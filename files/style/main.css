@@ -1,0 +1,124 @@
+@import url('variables.css');
+@import url('normalize.css');
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap');
+
+/*Font*/
+@font-face {
+    font-family: 'Haval';
+    src: url('../fonts/Haval-Regular.woff2') format('woff2'),
+    url('../fonts/Haval-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Haval';
+    src: url('../fonts/Haval-Medium.woff2') format('woff2'),
+    url('../fonts/Haval-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Haval';
+    src: url('../fonts/Haval-Light.woff2') format('woff2'),
+    url('../fonts/Haval-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/*Font*/
+
+body {
+    font-size: 14px;
+    font-family: Haval, sans-serif;
+    font-weight: normal;
+    line-height: 1.28;
+    color: #000;
+    background-color: #fff;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+a:hover {
+    text-decoration: underline;
+    color: inherit;
+}
+
+/*common*/
+.container {
+    width: var(--container-width);
+    max-width: 1170px;
+    margin: auto;
+}
+.text-center {
+    text-align: center;
+}
+/*common*/
+
+/*header*/
+.header {
+    width: 100%;
+    height: 110px;
+    background-color: #000;
+}
+.header-wrapper {
+
+}
+.header-top {
+
+}
+.header-logos {
+    display: flex;
+}
+.header-logos-haval {
+    display: flex;
+    flex-direction: column;
+}
+.header-logos-haval span {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 13px;
+    color: #FFFFFF;
+}
+.header-logos-asc {
+
+}
+/*header*/
+
+
+@media (max-width: 960px) {
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
