@@ -69,15 +69,21 @@ a:hover {
 .header-wrapper {
 
 }
+.header-divider {
+    width: 100%;
+    height: 1px;
+    background-color: #333;
+}
 .header-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 14px 0;
-    border-bottom: 1px solid #333;
 }
 .header-logos {
     display: flex;
+    align-items: end;
+    gap: 16px;
 }
 .header-logos-haval {
     display: flex;
@@ -89,23 +95,56 @@ a:hover {
     font-size: 11px;
     line-height: 13px;
     color: #FFFFFF;
+    margin-bottom: 10px;
+}
+.header-logos-divider {
+    width: 1px;
+    height: 22px;
+    background-color: #fff;
 }
 .header-logos-asc {
 
 }
 .header-phone {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
     font-style: normal;
     font-weight: 500;
     font-size: 15px;
     line-height: 17px;
     color: #FFFFFF;
 }
+.header-phone:hover {
+    color: #ffffff;
+}
+.header-phone-icon {
+    background-image: url("../images/phone_icn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 21px;
+    height: 24px;
+}
 .header-info {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
     font-style: normal;
     font-weight: 400;
     font-size: 13px;
     line-height: 15px;
     color: #FFFFFF;
+}
+.header-info-icon {
+    background-image: url("../images/pin_icn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 17px;
+    height: 28px;
 }
 .header-links {
     display: flex;
@@ -204,16 +243,26 @@ a:hover {
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
+    -webkit-transition: all .3s ease;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+.hero-button:hover {
+    opacity: 0.9;
 }
 /*hero-wrapper*/
 
 /*timer-wrapper*/
 .timer-wrapper {
     background-color: #f3f3f3;
-    padding: 36px 0 18px;
+}
+.timer-wrapper .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 .timer-box {
-
+    padding: 36px 0 18px;
 }
 .timer-title {
     font-style: normal;
@@ -222,6 +271,7 @@ a:hover {
     line-height: 19px;
     text-transform: uppercase;
     color: #000000;
+    margin-bottom: 16px;
 }
 .timer {
 
@@ -241,8 +291,305 @@ a:hover {
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
+    -webkit-transition: all .3s ease;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+.timer-button:hover {
+    opacity: 0.9;
 }
 /*timer-wrapper*/
+
+/*cars-list-wrapper*/
+.cars-list-wrapper {
+    background-color: #fff;
+    padding: 56px 0;
+}
+.cars-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 30px;
+}
+.car-card {
+    background-color: #F3F3F3;
+    padding: 40px;
+    position: relative;
+}
+.car-card-badge {
+    position: absolute;
+    top: -21px;
+    right: 40px;
+    background-color: var(--accent-color);
+    padding: 7px 20px;
+    min-width: 187px;
+    height: 42px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+.car-card-badge span {
+    color: #000;
+}
+.car-card-main {
+    position: relative;
+    background-color: #fff;
+    aspect-ratio: 480/356;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../images/car_card_slider_bg.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 82px;
+}
+.car-card-slider {
+    width: 100%;
+    height: 322px;
+    padding-bottom: 54px;
+    margin-bottom: -54px;
+}
+.car-card-slide {
+    width: 100%;
+}
+#haval-m-6 .car-card-slide picture {
+    width: 96%;
+    display: flex;
+    margin: auto;
+}
+#haval-dargo-x .car-card-slide picture {
+    width: 80%;
+    display: flex;
+    margin: 27px auto 0;
+}
+#haval-m-6 .swiper-pagination {
+    bottom: 4px;
+}
+#haval-m-6 .swiper-pagination .swiper-pagination-bullet {
+    --swiper-pagination-bullet-horizontal-gap: 8px;
+    --swiper-pagination-bullet-width: 24px;
+    --swiper-pagination-bullet-height: 24px;
+    opacity: 1;
+}
+#haval-m-6 .swiper-pagination .swiper-pagination-bullet-active {
+    opacity: 1;
+    background-color: initial;
+    box-shadow: 0px 0px 0px 3px #FFFFFF, 0px 0px 5px 2px #000000;
+    border-radius: 14px;
+}
+#haval-m-6 .swiper-pagination .swiper-pagination-bullet.bullet-1 {
+    background-color: #000;
+}
+#haval-m-6 .swiper-pagination .swiper-pagination-bullet.bullet-2 {
+    background-color: #E7E7E7;
+}
+#haval-m-6 .swiper-pagination .swiper-pagination-bullet.bullet-3 {
+    background-color: #A1A1A1;
+}
+
+#haval-dargo-x .swiper-pagination {
+    bottom: 4px;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet {
+    --swiper-pagination-bullet-horizontal-gap: 8px;
+    --swiper-pagination-bullet-width: 24px;
+    --swiper-pagination-bullet-height: 24px;
+    opacity: 1;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet-active {
+    opacity: 1;
+    background-color: initial;
+    box-shadow: 0px 0px 0px 3px #FFFFFF, 0px 0px 5px 2px #000000;
+    border-radius: 14px;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet.bullet-1 {
+    background-color: #ADADAD;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet.bullet-2 {
+    background-color: #000;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet.bullet-3 {
+    background-color: #E7E7E7;
+}
+#haval-dargo-x .swiper-pagination .swiper-pagination-bullet.bullet-4 {
+    background-color: #A13A21;
+}
+.car-card-slide-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 24px 24px 0;
+}
+.car-card-slide-top-model {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 31px;
+    color: #000000;
+}
+.car-card-slide-top-signup {
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 14px;
+    display: flex;
+    align-items: center;
+    color: #000000;
+    gap: 8px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.car-card-slide-top-signup-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 100%;
+    background-color: var(--accent-color);
+}
+.car-card-slide-top-signup-icon svg {
+    width: 18px;
+}
+.car-card-slide-price {
+    font-style: normal;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 23px;
+    color: #000000;
+    padding: 0 24px;
+}
+.car-card-slide-price span {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+.car-card-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 13px;
+    margin-bottom: 32px;
+}
+.car-card-list-item {
+    display: flex;
+    align-items: center;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 14px;
+    color: #000000;
+    gap: 10px;
+}
+.car-card-list-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 100%;
+    background-color: #000;
+}
+.car-card-list-icon svg {
+    width: 18px;
+}
+.car-card-list-item:hover .car-card-list-icon {
+    background-color: var(--accent-color);
+}
+.car-card-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.car-card-button {
+    width: 100%;
+    height: 58px;
+    background-color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    -webkit-transition: all .3s ease;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+.car-card-button:hover {
+    opacity: 0.8;
+}
+.car-card-button_black {
+    background-color: #000;
+    border: 1px solid #000;
+}
+.car-card-button_transparent {
+    background-color: transparent;
+    border: 1px solid #000;
+    color: #000;
+}
+.car-card-button_transparent:hover {
+    background-color: #e1e1e1;
+}
+
+/*cars-list-wrapper*/
+
+/*modal-form-wrapper*/
+.modal-form-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 380px;
+}
+.modal-form-control input {
+    width: 100%;
+    height: 58px;
+    background-color: transparent;
+    border: 1px solid #000;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    padding: 0 20px;
+}
+.modal-form-control button {
+    width: 100%;
+    height: 58px;
+    background-color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    -webkit-transition: all .3s ease;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+/*modal-form-wrapper*/
 
 @media (max-width: 960px) {
 
