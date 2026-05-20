@@ -30,3 +30,53 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+// Menu
+document.addEventListener('DOMContentLoaded', () => {
+    const body = document.body;
+    const burger = document.querySelector('.header-hamburger');
+    const burgerClose = document.querySelector('.header-hamburger-close');
+    const menu = document.querySelector('.header-links');
+    const mq = window.matchMedia('(max-width: 960px)');
+
+    if (!burger || !menu) return;
+
+    // открыть меню
+    burger.addEventListener('click', (e) => {
+        console.log('wew')
+        if (!mq.matches) return;
+        e.stopPropagation();
+        body.classList.add('drop-down-active');
+        console.log('wew')
+    });
+
+    // закрыть по кнопке закрытия
+    if (burgerClose) {
+        burgerClose.addEventListener('click', (e) => {
+            if (!mq.matches) return;
+            e.stopPropagation();
+            body.classList.remove('drop-down-active');
+        });
+    }
+
+    // закрыть по клику вне меню
+    document.addEventListener('click', (e) => {
+        if (!mq.matches) return;
+
+        if (
+            body.classList.contains('drop-down-active') &&
+            !menu.contains(e.target) &&
+            !burger.contains(e.target)
+        ) {
+            body.classList.remove('drop-down-active');
+        }
+    });
+
+    // если вышли за 960px — принудительно закрываем
+    mq.addEventListener('change', (e) => {
+        if (!e.matches) {
+            body.classList.remove('drop-down-active');
+        }
+    });
+});
+// Menu
+
