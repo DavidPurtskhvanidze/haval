@@ -29,8 +29,6 @@
     font-style: normal;
     font-display: swap;
 }
-
-
 /*Font*/
 
 body {
@@ -78,12 +76,12 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 14px 0;
+    padding: clamp(8px, calc(14 / var(--clamp-width) * 100vw), 14px) 0;
 }
 .header-logos {
     display: flex;
     align-items: end;
-    gap: 16px;
+    gap: clamp(8px, calc(16 / var(--clamp-width) * 100vw), 16px);
 }
 .header-logos-haval {
     display: flex;
@@ -92,14 +90,14 @@ a:hover {
 .header-logos-haval span {
     font-style: normal;
     font-weight: 400;
-    font-size: 11px;
-    line-height: 13px;
+    font-size: clamp(8px, calc(11 / var(--clamp-width) * 100vw), 11px);
+    line-height: 1.6;
     color: #FFFFFF;
-    margin-bottom: 10px;
+    margin-bottom: clamp(8px, calc(10 / var(--clamp-width) * 100vw), 10px);
 }
 .header-logos-divider {
     width: 1px;
-    height: 22px;
+    height: clamp(16px, calc(22 / var(--clamp-width) * 100vw), 22px);
     background-color: #fff;
 }
 .header-logos-asc {
@@ -109,11 +107,11 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: start;
-    gap: 12px;
+    gap: clamp(6px, calc(12 / var(--clamp-width) * 100vw), 12px);
     font-style: normal;
     font-weight: 500;
-    font-size: 15px;
-    line-height: 17px;
+    font-size: clamp(12px, calc(15 / var(--clamp-width) * 100vw), 15px);
+    line-height: 1.6;
     color: #FFFFFF;
 }
 .header-phone:hover {
@@ -124,18 +122,18 @@ a:hover {
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
-    width: 21px;
-    height: 24px;
+    width: clamp(14px, calc(21 / var(--clamp-width) * 100vw), 21px);
+    height: clamp(14px, calc(21 / var(--clamp-width) * 100vw), 21px);
 }
 .header-info {
     display: flex;
     align-items: center;
     justify-content: start;
-    gap: 12px;
+    gap: clamp(6px, calc(12 / var(--clamp-width) * 100vw), 12px);
     font-style: normal;
     font-weight: 400;
-    font-size: 13px;
-    line-height: 15px;
+    font-size: clamp(7px, calc(13 / var(--clamp-width) * 100vw), 13px);
+    line-height: 1.6;
     color: #FFFFFF;
 }
 .header-info-icon {
@@ -143,19 +141,19 @@ a:hover {
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
-    width: 17px;
-    height: 28px;
+    width: clamp(10px, calc(17 / var(--clamp-width) * 100vw), 17px);
+    height: clamp(14px, calc(28 / var(--clamp-width) * 100vw), 28px);
 }
 .header-links {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 0;
+    padding: clamp(7px, calc(10 / var(--clamp-width) * 100vw), 10px) 0;
 }
 .header-links-list {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: clamp(7px, calc(14 / var(--clamp-width) * 100vw), 14px);
 }
 .header-links-list-item {
 
@@ -165,8 +163,8 @@ a:hover {
     text-decoration: none;
     font-style: normal;
     font-weight: 500;
-    font-size: 10px;
-    line-height: 12px;
+    font-size: clamp(8px, calc(10 / var(--clamp-width) * 100vw), 10px);
+    line-height: 1.6;
     align-items: center;
     color: #FFFFFF;
 }
@@ -209,7 +207,7 @@ a:hover {
     align-items: center;
     flex-direction: column;
     width: 100%;
-    top: 64px;
+    top: clamp(32px, calc(64 / var(--clamp-width) * 100vw), 64px);
 }
 .hero-title {
     background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 38.72%, rgba(0, 0, 0, 0.5) 61.63%, rgba(0, 0, 0, 0) 100%);
@@ -217,34 +215,34 @@ a:hover {
     padding: 17px 0 20px;
     font-style: normal;
     font-weight: 500;
-    font-size: 40px;
-    line-height: 55px;
+    font-size: clamp(20px, calc(40 / var(--clamp-width) * 100vw), 40px);
+    line-height: 1.6;
     text-align: center;
     color: #FFFFFF;
     display: block;
     width: 100%;
-    margin-bottom: 24px;
+    margin-bottom: clamp(16px, calc(24 / var(--clamp-width) * 100vw), 24px);
 }
 .hero-title span {
     color: var(--accent-color);
 }
 .hero-button {
     border: none;
-    max-width: 374px;
+    max-width: clamp(284px, calc(374 / var(--clamp-width) * 100vw), 374px);
     width: 100%;
-    height: 60px;
+    height: clamp(40px, calc(60 / var(--clamp-width) * 100vw), 60px);
     background-color: var(--accent-color);
     font-style: normal;
     font-weight: 500;
-    font-size: 16px;
-    line-height: 19px;
+    font-size: clamp(12px, calc(16 / var(--clamp-width) * 100vw), 16px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
-    -webkit-transition: all .3s ease;
-    transition: all .3s ease;
+    -webkit-transition: opacity .3s ease;
+    transition: opacity .3s ease;
     cursor: pointer;
 }
 .hero-button:hover {
@@ -262,37 +260,42 @@ a:hover {
     justify-content: space-between;
 }
 .timer-box {
-    padding: 36px 0 18px;
+    flex: 1;
+    padding: clamp(24px, calc(36 / var(--clamp-width) * 100vw), 36px) 0 clamp(12px, calc(18 / var(--clamp-width) * 100vw), 18px);
 }
 .timer-title {
     font-style: normal;
     font-weight: 400;
-    font-size: 16px;
-    line-height: 19px;
+    font-size: clamp(12px, calc(16 / var(--clamp-width) * 100vw), 16px);
+    line-height: 1.6;
     text-transform: uppercase;
     color: #000000;
-    margin-bottom: 16px;
+    margin-bottom: clamp(10px, calc(16 / var(--clamp-width) * 100vw), 16px);
 }
 .timer {
-
+    width: 571px;
+}
+.timer .sinoby-timer {
+    position: relative;
+    left: -6%;
 }
 .timer-button {
     border: none;
-    max-width: 467px;
+    max-width: clamp(360px, calc(467 / var(--clamp-width) * 100vw), 467px);
     width: 100%;
-    height: 70px;
+    height: clamp(50px, calc(70 / var(--clamp-width) * 100vw), 70px);
     background-color: var(--accent-color);
     font-style: normal;
     font-weight: 500;
-    font-size: 16px;
-    line-height: 19px;
+    font-size: clamp(12px, calc(16 / var(--clamp-width) * 100vw), 16px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
-    -webkit-transition: all .3s ease;
-    transition: all .3s ease;
+    -webkit-transition: opacity .3s ease;
+    transition: opacity .3s ease;
     cursor: pointer;
 }
 .timer-button:hover {
@@ -303,17 +306,17 @@ a:hover {
 /*cars-list-wrapper*/
 .cars-list-wrapper {
     background-color: #fff;
-    padding: 56px 0;
+    padding: clamp(36px, calc(56 / var(--clamp-width) * 100vw), 56px) 0;
 }
 .cars-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: 30px;
+    gap: clamp(20px, calc(30 / var(--clamp-width) * 100vw), 30px);
 }
 .car-card {
     background-color: #F3F3F3;
-    padding: 40px;
+    padding: clamp(20px, calc(40 / var(--clamp-width) * 100vw), 40px);
     position: relative;
 }
 .car-card-badge {
@@ -322,12 +325,12 @@ a:hover {
     right: 40px;
     background-color: var(--accent-color);
     padding: 7px 20px;
-    min-width: 187px;
-    height: 42px;
+    min-width: clamp(150px, calc(187 / var(--clamp-width) * 100vw), 187px);
+    height: clamp(32px, calc(42 / var(--clamp-width) * 100vw), 42px);
     font-style: normal;
     font-weight: 500;
-    font-size: 12px;
-    line-height: 14px;
+    font-size: clamp(8px, calc(12 / var(--clamp-width) * 100vw), 12px);
+    line-height: 1.6;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -351,16 +354,17 @@ a:hover {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    margin-bottom: 82px;
 }
 .car-card-slider {
     width: 100%;
     height: 322px;
-    padding-bottom: 54px;
-    margin-bottom: -54px;
 }
 .car-card-slide {
     width: 100%;
+}
+.car-card .swiper-pagination {
+    position: static;
+    padding: clamp(16px, calc(27 / var(--clamp-width) * 100vw), 27px) 0;
 }
 #haval-m-6 .car-card-slide picture {
     width: 96%;
@@ -372,20 +376,17 @@ a:hover {
     display: flex;
     margin: 27px auto 0;
 }
-#haval-m-6 .swiper-pagination {
-    bottom: 4px;
-}
-#haval-m-6 .swiper-pagination .swiper-pagination-bullet {
-    --swiper-pagination-bullet-horizontal-gap: 8px;
-    --swiper-pagination-bullet-width: 24px;
-    --swiper-pagination-bullet-height: 24px;
+.swiper-pagination .swiper-pagination-bullet {
+    --swiper-pagination-bullet-horizontal-gap: clamp(6px, calc(8 / var(--clamp-width) * 100vw), 8px);
+    --swiper-pagination-bullet-width: clamp(12px, calc(24 / var(--clamp-width) * 100vw), 24px);
+    --swiper-pagination-bullet-height: clamp(12px, calc(24 / var(--clamp-width) * 100vw), 24px);
     opacity: 1;
 }
 #haval-m-6 .swiper-pagination .swiper-pagination-bullet-active {
     opacity: 1;
     background-color: initial;
     box-shadow: 0px 0px 0px 3px #FFFFFF, 0px 0px 5px 2px #000000;
-    border-radius: 14px;
+    border-radius: 50%;
 }
 #haval-m-6 .swiper-pagination .swiper-pagination-bullet.bullet-1 {
     background-color: #000;
@@ -395,16 +396,6 @@ a:hover {
 }
 #haval-m-6 .swiper-pagination .swiper-pagination-bullet.bullet-3 {
     background-color: #A1A1A1;
-}
-
-#haval-dargo-x .swiper-pagination {
-    bottom: 4px;
-}
-#haval-dargo-x .swiper-pagination .swiper-pagination-bullet {
-    --swiper-pagination-bullet-horizontal-gap: 8px;
-    --swiper-pagination-bullet-width: 24px;
-    --swiper-pagination-bullet-height: 24px;
-    opacity: 1;
 }
 #haval-dargo-x .swiper-pagination .swiper-pagination-bullet-active {
     opacity: 1;
@@ -428,25 +419,27 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 20px;
-    padding: 24px 24px 0;
+    margin-bottom: clamp(12px, calc(20 / var(--clamp-width) * 100vw), 20px);
+    padding: clamp(16px, calc(24 / var(--clamp-width) * 100vw), 24px) clamp(16px, calc(24 / var(--clamp-width) * 100vw), 24px) 0;
 }
 .car-card-slide-top-model {
     font-style: normal;
     font-weight: 500;
-    font-size: 22px;
-    line-height: 31px;
+    font-size: clamp(16px, calc(22 / var(--clamp-width) * 100vw), 22px);
+    line-height: 1.6;
     color: #000000;
 }
 .car-card-slide-top-signup {
     font-style: normal;
     font-weight: 300;
-    font-size: 12px;
-    line-height: 14px;
+    font-size: clamp(8px, calc(12 / var(--clamp-width) * 100vw), 12px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
+    justify-content: start;
+    text-align: start;
     color: #000000;
-    gap: 8px;
+    gap: clamp(6px, calc(8 / var(--clamp-width) * 100vw), 8px);
     border: none;
     background-color: transparent;
     cursor: pointer;
@@ -455,21 +448,21 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 28px;
-    height: 28px;
+    width: clamp(18px, calc(28 / var(--clamp-width) * 100vw), 28px);
+    height: clamp(18px, calc(28 / var(--clamp-width) * 100vw), 28px);
     border-radius: 100%;
     background-color: var(--accent-color);
 }
 .car-card-slide-top-signup-icon svg {
-    width: 18px;
+    width: clamp(10px, calc(18 / var(--clamp-width) * 100vw), 18px);
 }
 .car-card-slide-price {
     font-style: normal;
     font-weight: 300;
-    font-size: 20px;
-    line-height: 23px;
+    font-size: clamp(16px, calc(20 / var(--clamp-width) * 100vw), 20px);
+    line-height: 1.6;
     color: #000000;
-    padding: 0 24px;
+    padding: 0 clamp(16px, calc(24 / var(--clamp-width) * 100vw), 24px);
 }
 .car-card-slide-price span {
     color: var(--accent-color);
@@ -479,30 +472,30 @@ a:hover {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: 13px;
-    margin-bottom: 32px;
+    gap: clamp(8px, calc(13 / var(--clamp-width) * 100vw), 13px);
+    margin-bottom: clamp(16px, calc(32 / var(--clamp-width) * 100vw), 32px);
 }
 .car-card-list-item {
     display: flex;
     align-items: center;
     font-style: normal;
     font-weight: 300;
-    font-size: 12px;
-    line-height: 14px;
+    font-size: clamp(8px, calc(12 / var(--clamp-width) * 100vw), 12px);
+    line-height: 1.6;
     color: #000000;
-    gap: 10px;
+    gap: clamp(8px, calc(10 / var(--clamp-width) * 100vw), 10px);
 }
 .car-card-list-icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 28px;
-    height: 28px;
+    width: clamp(18px, calc(28 / var(--clamp-width) * 100vw), 28px);
+    height: clamp(18px, calc(28 / var(--clamp-width) * 100vw), 28px);
     border-radius: 100%;
     background-color: #000;
 }
 .car-card-list-icon svg {
-    width: 18px;
+    width: clamp(10px, calc(18 / var(--clamp-width) * 100vw), 18px);
 }
 .car-card-list-item:hover .car-card-list-icon {
     background-color: var(--accent-color);
@@ -511,24 +504,24 @@ a:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: clamp(6px, calc(12 / var(--clamp-width) * 100vw), 12px);
 }
 .car-card-button {
     width: 100%;
-    height: 58px;
+    height: clamp(32px, calc(58 / var(--clamp-width) * 100vw), 58px);
     background-color: var(--accent-color);
     border: 1px solid var(--accent-color);
     font-style: normal;
     font-weight: 500;
-    font-size: 14px;
-    line-height: 16px;
+    font-size: clamp(10px, calc(14 / var(--clamp-width) * 100vw), 14px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
-    -webkit-transition: all .3s ease;
-    transition: all .3s ease;
+    -webkit-transition: opacity .3s ease;
+    transition: opacity .3s ease;
     cursor: pointer;
 }
 .car-card-button:hover {
@@ -553,46 +546,94 @@ a:hover {
 .modal-form-wrapper {
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    width: 380px;
+    gap: clamp(12px, calc(16 / var(--clamp-width) * 100vw), 16px);
+    width: clamp(220px, calc(380 / var(--clamp-width) * 100vw), 380px);
 }
 .modal-form-control input {
     width: 100%;
-    height: 58px;
+    height: clamp(32px, calc(58 / var(--clamp-width) * 100vw), 58px);
     background-color: transparent;
     border: 1px solid #000;
     font-style: normal;
     font-weight: 300;
-    font-size: 14px;
-    line-height: 16px;
+    font-size: clamp(8px, calc(14 / var(--clamp-width) * 100vw), 14px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #000;
-    padding: 0 20px;
+    padding: 0 clamp(10px, calc(20 / var(--clamp-width) * 100vw), 20px);
 }
 .modal-form-control button {
     width: 100%;
-    height: 58px;
+    height: clamp(32px, calc(58 / var(--clamp-width) * 100vw), 58px);
     background-color: var(--accent-color);
     border: 1px solid var(--accent-color);
     font-style: normal;
     font-weight: 500;
-    font-size: 14px;
-    line-height: 16px;
+    font-size: clamp(8px, calc(14 / var(--clamp-width) * 100vw), 14px);
+    line-height: 1.6;
     display: flex;
     align-items: center;
     justify-content: center;
     text-transform: uppercase;
     color: #FFFFFF;
-    -webkit-transition: all .3s ease;
-    transition: all .3s ease;
+    -webkit-transition: opacity .3s ease;
+    transition: opacity .3s ease;
     cursor: pointer;
 }
 /*modal-form-wrapper*/
-
+@media (max-width: 1440px) {
+    .header-top {
+        padding-inline: 16px;
+    }
+    .header-links {
+        padding-inline: 16px;
+    }
+    .timer-wrapper .container {
+        padding-inline: 16px;
+    }
+    .cars-list-wrapper .container {
+        padding-inline: 16px;
+    }
+}
+@media (max-width: 1170px) {
+    .timer-wrapper .container {
+        flex-direction: column;
+        padding-bottom: 20px;
+    }
+    .timer-title {
+        text-align: center;
+    }
+    .timer {
+        width: 400px;
+        height: 80px;
+    }
+    .timer .sinoby-timer {
+        left: auto;
+    }
+}
 @media (max-width: 960px) {
-
+    .cars-list {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 40px;
+    }
+    .car-card {
+        width: 350px;
+        margin: auto;
+    }
+    .hero-bg-picture {
+        height: 100vh;
+    }
+}
+@media (max-width: 380px) {
+    .timer {
+        width: 320px;
+        height: 80px;
+    }
+    .car-card-slide-top-model {
+        font-size: clamp(12px, calc(22 / var(--clamp-width) * 100vw), 22px);
+    }
 }
 
 
